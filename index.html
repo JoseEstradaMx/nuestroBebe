@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de Revelación de Género - Minimalista</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fefdfa; /* Fondo crema muy claro */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #4a4a4a;
+            text-rendering: optimizeLegibility;
+        }
+
+        /* Contenedor principal de la tarjeta minimalista */
+        .invitation-card {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 30px;
+            padding: 50px 40px;
+            width: 90%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Sombra muy sutil */
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #f1f1f1;
+        }
+
+        /* Contenedor de las huellas de pies */
+        .baby-feet {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+        
+        /* Estilo para los SVG de las huellas */
+        .baby-foot-svg {
+            width: 70px; /* Tamaño de las huellas */
+            height: auto;
+            margin: 0 12px; /* Espaciado limpio entre huellas */
+            display: block;
+        }
+
+        /* Título principal con fuente caligráfica */
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #333;
+            font-size: 3.2rem;
+            margin: 0 0 15px 0;
+            font-weight: 500;
+        }
+
+        /* Subtítulo pulido y ajustado con el mensaje de pañales/toallitas */
+        p.subtitle {
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin: 0 auto 35px auto;
+            max-width: 90%;
+            font-weight: 300;
+        }
+
+        /* Caja de detalles (Fecha, Hora, Lugar, RSVP) */
+        .details-container {
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 25px 0;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .details-item {
+            margin-bottom: 20px;
+        }
+
+        .details-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-label {
+            display: block;
+            color: #888;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .detail-value {
+            font-size: 1.1rem;
+            color: #333;
+            font-weight: 400;
+        }
+
+        /* Botón de RSVP (no funcional) */
+        .rsvp-btn {
+            display: inline-block;
+            background: transparent;
+            color: #333;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            border: 1px solid #ccc;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .rsvp-btn:hover {
+            border-color: #333;
+            background: #333;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <img src="huellitas.png" width="300">
+
+        <h1>¿Niño o Niña?</h1>
+        
+        <p class="subtitle">
+            Acompáñanos a descubrir el secreto más dulce de nuestro bebé.<br><br>
+            Si crees que será una NIÑA, trae un paquete de pañales.<br>
+            Si crees un NIÑO, trae un paquete de toallitas húmedas.
+        </p>
+
+        <div class="details-container">
+            <div class="details-item">
+                <span class="detail-label">Fecha</span>
+                <span class="detail-value">Domingo, 12 de Abril de 2026</span>
+            </div>
+            
+            <div class="details-item">
+                <span class="detail-label">Hora de llegada</span>
+                <span class="detail-value">3:30 PM</span>
+            </div>
+
+            <div class="details-item">
+                <span class="detail-label">Ubicación</span>
+                <span class="detail-value">Calle Ing. Rafael García Moreno #201<br>
+                    Col. Cuauhtémoc, Toluca centro.<br><br>
+				<a href="https://www.google.com/maps/search/?api=1&query=Ing.+Rafael+García+Moreno+201,+Cuauhtémoc,+50130+Toluca+de+Lerdo,+Méx." target="_blank" class="map-link">
+                        📍 Ver en Google Maps
+                </a>
+				</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
